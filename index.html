@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rolling Shapes Tic Tac Toe</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Welcome Screen -->
+<div id="welcomeScreen" class="screen">
+    <h1 class="bigHeading">WELCOME!</h1>
+    <button class="bigButton" id="welcomeNext">Next</button>
+</div>
+
+<!-- Instructions Screen -->
+<div id="instructionsScreen" class="screen" style="display:none;">
+    <div class="instructions-box">
+        <h1>Tic Tac Toe Instructions</h1>
+    <h3>Players can play tic-tac-toe in two modes:</h3>
+    <ul>
+        <li><strong>Classic Mode</strong>
+            <ul>
+                <li>Players take turns to fill the board.</li>
+                <li>If the board fills, oldest pieces roll off automatically.</li>
+                <li>Each player has 10 seconds per move. Timeout removes a random piece.</li>
+                <li>First player to make a line of 3 wins!</li>
+            </ul>
+        </li>
+        <li><strong>Custom Mode</strong>
+            <ul>
+                <li>Players select a shape and color.</li>
+                <li>Take turns to place your shape.</li>
+                <li>If the board fills, oldest pieces roll off automatically.</li>
+                <li>Each player has 10 seconds per move. Timeout removes a random piece.</li>
+                <li>First player to make a line of 3 wins!</li>
+            </ul>
+        </li>
+    </ul>
+        <button class="bigButton" id="instructionsNext">Start</button>
+    </div>
+</div>
+<!-- Mode Selection Screen -->
+<div id="modeScreen" class="screen" style="display:none;">
+    <h2>Choose Mode</h2>
+    <button class="bigButton" id="classicBtn">Classic (X/O)</button>
+    <button class="bigButton" id="twistBtn">Twist (Shapes/Colors)</button>
+</div>
+
+<!-- Player Selection Screen -->
+<div id="playerSelectScreen" class="screen" style="display:none;">
+    <h2 id="playerTitle">Player 1: Choose your shape</h2>
+    <div id="shapeOptions" class="options-container">
+        <div class="shapeOption" data-shape="●">●</div>
+        <div class="shapeOption" data-shape="▲">▲</div>
+        <div class="shapeOption" data-shape="■">■</div>
+        <div class="shapeOption" data-shape="⬭">⬭</div>
+    </div>
+    <h2>Choose your color</h2>
+    <div id="colorOptions" class="options-container">
+        <div class="colorOption" data-color="#ff0000" style="background-color:#ff0000"></div>
+        <div class="colorOption" data-color="#00ff00" style="background-color:#00ff00"></div>
+        <div class="colorOption" data-color="#0000ff" style="background-color:#0000ff"></div>
+        <div class="colorOption" data-color="#ff00ff" style="background-color:#ff00ff"></div>
+        <div class="colorOption" data-color="#ffa500" style="background-color:#ffa500"></div>
+    </div>
+    <button class="bigButton" id="selectBtn">Confirm</button>
+</div>
+
+<!-- Game Screen -->
+<div id="gameScreen" class="screen" style="display:none;">
+    <h1>Tic Tac Toe Game</h1>
+    <div class="status-bar">
+        <div id="turn" class="turn-indicator"></div>
+        <div id="timerDisplay" class="timer">10s</div>
+    </div>
+    <div class="board" id="board"></div>
+    <div id="winnerPop" class="winner-pop" style="display:none;"></div>
+    <button class="bigButton" id="reset">Restart Game</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
